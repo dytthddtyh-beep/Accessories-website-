@@ -1,0 +1,333 @@
+*{
+  box-sizing: border-box;
+  }
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background-color: #a97149;
+  z-index: 1000;}
+ .i2 {
+    float: left;
+    margin: 10px 10px 0 20px;
+    position: static;
+    color: white;
+    margin-right: -30px;
+    position: fixed;
+  }
+.btn{
+  width: 200px;
+  height: 30px;
+  border-radius: 60px;
+border: 2px solid white;
+  margin-left:80px;
+margin-top:15px;
+float: left;
+  margin-right:25px ;
+}
+.i1 {
+    margin-top:-5px;
+  margin-right:100px;
+  color:black;
+  font-size: 10px;
+  }
+  .dropdown {
+  position: relative;
+}
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background-color:hwb(60 16% 15% / 0.40784313725490196);
+  width: 150px;
+  display: none;
+  z-index: 999;
+}
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+.dropdown-menu li {
+  display: block;
+  padding: 10px;
+  font-size: 10px;
+  color:#6F4E37;
+  position: relative;
+}
+.links {
+  list-style: none;
+  float: right;
+  margin: 10px;
+}
+.links li {
+  list-style: none;
+  display: inline-block;
+  color: white;
+  padding-right: 25px;
+  margin: 10px;
+  font-size: 10px;
+position: relative;
+}
+.links li a{
+  color:white;
+  text-decoration: none;
+}
+.dropdown-menu li::after {
+  content: absolute;
+  left: 15px;          /* يبدأ من نفس بداية الكلام */
+  bottom: 6px;         /* المسافة تحت الكلمة */
+  width: 0;            /* مخفي في البداية */
+  height: 2px;         /* سُمك الخط */
+  background-color: #6F4E37; /* لون الخط البني */
+  transition: width 0.3s ease; /* نعومة الحركة */
+}
+
+/* لما تقفي على العنصر الخط يظهر ويتحرك */
+.dropdown-menu li:hover::after {
+width: calc(100% - 30px); }
+/* الخط المخفي تحت الكلمة */
+.links li::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px; /* مسافة الخط تحت الكلام */
+  width: 0;      /* بيبدأ بعرض صفر */
+  height: 2px;   /* سُمك الخط */
+  background-color: beige; /* لون الخط */
+  transition: width 0.3s ease; /* سرعة ونعومة الحركة */
+}
+/* لما تقفي على الكلمة الخط يكبر */
+.links li:hover::after {
+  width: 75%; /* أو 100% لو مفيش padding-right كبير */
+}
+.container2{
+  width: 100%;
+  margin: auto;
+  margin-top: 40px;
+}
+.h6{
+  color:beige;
+text-align: center
+}
+.p9 {
+    margin-top: 6px;
+    text-align: center;
+    position: relative;
+     font-size: 10px;
+  color:white;
+}
+.btn1{
+  margin-left:500px;
+  width: 200px;
+  height:80px;
+  border-radius:25px;
+  background-color: white;
+  border:2px solid  #6F4E37;
+}
+.btn1:hover{
+  background-color:#6F4E37;
+  }
+.btn2{
+  width: 200px;
+  height: 80px;
+  border-radius:25px;
+  background-color:2px solid  #6F4E37;
+}
+.btn2:hover{
+  background-color:#6F4E37;}
+.title1{
+  font-size: 30px;
+  text-align:  center;
+  text-transform: capitalize;
+color:black;
+  }
+.line{
+  width: 90px;
+height: 4px;
+  background-color:black;
+  margin: auto;
+margin-top:-30px;}
+  i{
+    color:black;
+    font-size: 20px;
+    margin-top: -20px;
+  margin-left: -40px;
+    }
+
+
+  .body2 {
+  clear: both;
+  position: relative;
+  width: 100%;
+    }
+.home {
+  width: 100%;
+  height: 900px;
+  margin: auto;
+  background-image: url("Hhh.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  text-align: center;
+  padding-top: 150px;
+}
+.title1{
+  font-size: 34px;
+  text-align: center;
+  text-transform: capitalize;}
+.line{
+  width: 90px;
+  height: 4px;
+  background-color:#6F4E37;
+  margin: auto;
+margin-top: -40px;}
+  .container{
+    width: 80%;
+  margin: auto;
+    margin-top: -400px;
+  }
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  padding: 20px 20px;
+  margin-top: -500px;
+}
+.card {
+  width: 280px;
+  padding: 30px 20px;
+  border: 1px solid #999;
+  border-radius: 30px;
+  text-align: center;
+  background: #fff;
+  position: relative;
+}
+
+.card i {
+  display: block;
+  font-size: 20px;
+  color: #6f4e37;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  margin-bottom: 12px;
+  color: #111;
+}
+
+.card p {
+  margin-bottom: 18px;
+  color: #555;
+  font-size: 14px;
+}
+
+.card a {
+  text-decoration: none;
+  color: #6f4e37;
+  font-weight: bold;
+}
+.card::after{
+  content:"";
+  position: absolute;
+  width: 0;
+  height: 0;
+  top: 0;
+  left: 0;
+  background-color:#6f4e37;
+  opacity: 0.5;}
+.card:hover::after{
+  width: 100%;
+  height: 100%;
+  transition: 1s;}
+.title2{
+  font-size: 30px;
+  text-align: center;
+  text-transform: capitalize;
+}
+.works-container {
+  width: 85%;
+  margin: auto;
+
+  
+}
+
+.works-parent {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+.works-img {
+    position: relative;
+    width: 300px;
+    height: auto;
+    overflow: visible;
+    border-radius: 6px;
+}
+  
+
+  .works-img img {
+  width: 100%;
+  height: 300%;
+  object-fit: cover;
+  display: block;
+  }
+
+.works-info {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  opacity: 0;
+  transition: 0.35s ease;
+}
+
+.works-img:hover .works-info {
+  opacity: 1;
+}
+
+.works-info-title {
+  color: #ffffff;
+  font-size: 20px;
+  margin: 0;
+}
+
+.works-info-p {
+  color: #f1f1f1;
+  font-size: 10px;
+  margin: 0;
+  }
+.works-icons {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+.works-icons a {
+  width: 34px;
+  height: 30px;
+  background-color: #ffffff;
+  color: #333333;
+  border-radius: 4px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.works-icons i {
+  color: #333333;
+  font-size: 16px;
+}
+
+
+
+
+  
