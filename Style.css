@@ -934,7 +934,7 @@
 }
 
 .news-section {
-    max-width: 1000px;
+    max-width: 400px;
     margin: 60px auto;
     padding: 0 20px;
     text-align: center;
@@ -971,6 +971,7 @@
     padding: 15px;
     overflow: hidden;
     height: 400px;
+    width: 300px;
 }
 
 .news-card::after {
