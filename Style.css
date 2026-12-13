@@ -108,7 +108,7 @@ width: calc(100% - 30px); }
 .main{
   width: 100%;
   height: 100vh;
- background-image:url(Hhh.png) ;
+ background-image:url(Hhh.png); 
   position: relative;
   }
 .main-overlay{
