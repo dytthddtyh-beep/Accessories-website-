@@ -1027,12 +1027,13 @@ margin-right: -40px;
   position: relative;
   z-index: 10;
   text-align: center;
- margin-top:-1000px;
+ margin-top:-1900px;
 }
 
 .news-title::after {
   content: "";
-  display: block;
+ position:absolute;
+ display: block;
   width: 55px;
   height: 3px;
   background-color: #7c8cf8;
