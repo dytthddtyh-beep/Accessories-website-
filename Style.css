@@ -369,7 +369,7 @@ margin-top: -40px;}
   font-size:30px;
   text-align: center;
   text-transform: capitalize;}
-section2{ 
+.section2{ 
     background-color:white;
     width: 100%;
     min-height: 500px;
@@ -1020,7 +1020,13 @@ margin-right: -40px;
 .news-title {
   font-size: 32px;
   color: #111;
-  margin-bottom: 10px;
+  margin: 30px auto 10px auto;
+  width: 100%;
+  display: block;
+  clear: both;
+  position: relative;
+  z-index: 10;
+  text-align: center;
 }
 
 .news-title::after {
