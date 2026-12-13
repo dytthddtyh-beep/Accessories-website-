@@ -1027,12 +1027,12 @@ margin-right: -40px;
   position: relative;
   z-index: 10;
   text-align: center;
- margin-top:-1900px;
+ margin-top:-60px;
 }
 
 .news-title::after {
   content: "";
- position:absolute;
+ 
  display: block;
   width: 55px;
   height: 3px;
