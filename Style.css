@@ -1124,6 +1124,7 @@
     color: #3a4068;
     text-transform: uppercase;
 }
+margin-bottom: 50px;
 
 /* Responsive */
 @media (max-width: 768px) {
