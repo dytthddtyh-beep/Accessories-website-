@@ -971,7 +971,7 @@
     border-radius: 10px;
     padding: 15px;
     overflow: hidden;
-    height: 500px;
+    height: 400px;
     width: 300px;
 }
 
@@ -1000,7 +1000,7 @@
 
 .news-img img {
     width: 80%;
-    height: 100px;
+    height: 300px;
     object-fit: cover;
     display: block;
     margin: auto;
