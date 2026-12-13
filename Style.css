@@ -1001,7 +1001,7 @@
 .news-img img {
     width: 90%;
     height: 220px;
-    object-fit: cover;
+    object-fit: contain;
     display: block;
     margin: auto;
 }
