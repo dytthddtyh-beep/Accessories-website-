@@ -1009,64 +1009,89 @@ margin-right: -40px;
   height: 3px;
   background-color: #000000;
   margin: 10px auto 30px auto; }
-}
-
-.news-meta {
-  display: flex;
-  justify-content: center;
-  gap: 14px;
-  font-size: 10px;
-  font-weight: bold;
-  color: #111;
-  margin-bottom: 12px;
-}
-
-.news-meta i {
-  color: #6F4E37;
-  margin-right: 3px;
-  font-size: 10px;
-  margin: 2px;
-}
-
-.news-info h3 {
-  font-size: 10px;
-  color: #111;
-  margin-bottom: 12px;
-  transition: color 0.35s ease;
+.news-section {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 0 20px;
   text-align: center;
+  
 }
 
-.news-info p {
-  font-size: 10px;
-  line-height: 1.6;
-  color: #555;
-  margin-bottom: 18px;
-  transition: color 0.35s ease;
+.news-title {
+  font-size: 32px;
+  color: #111;
+  margin-bottom: 10px;
 }
 
-.read-more {
-  display: inline-block;
-  font-size: 13px;
-  font-weight: bold;
-  color:#6F4E37 ;
-  text-decoration: none;
-  transition: color 0.35s ease;
-  text-align: center;
-  margin-left: 40px;
+.news-title::after {
+  content: "";
+  display: block;
+  width: 55px;
+  height: 3px;
+  background-color: #7c8cf8;
+  margin: 10px auto 40px;
+}
+
+.news-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: -500px;
 }
 
 
-.news-card:hover .news-info h3 {
-  color: #ffffff;
+.news-card {
+  position: relative;
+  background-color: #ffffff;
+  border: 1px solid #9fa8da;
+  border-radius: 10px;
+  padding: 12px 15px;
+  overflow: hidden;
+  height: 600px;
+  width: 300px;
+  margin-left: 30px;
 }
 
-.news-card:hover .news-info p {
-  color: #1a237e;
+
+.news-card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 0;
+  background-color: rgba(222, 153, 13, 0.45098039215686275);
+  transition: height 0.45s ease;
+  z-index: 1;
+  pointer-events: none;
+}
+  .news-card:hover::after {
+  height: 100%;
 }
 
-.news-card:hover .read-more {
-  color: #283593;
+
+.news-img {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  
+
 }
+
+.news-img img {
+  width: 70%;
+  object-fit: cover;
+  display: block;
+  margin: auto;
+}
+
+
+.news-info {
+  position: relative;
+  z-index: 2;
+}
+
+
 
 
 
