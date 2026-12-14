@@ -1000,7 +1000,7 @@
 .news-img img {
     width: 180px;
     height: 160px;
-    object-fit: cover;
+    object-fit: contain;
     display: block;
     margin: auto;
 }
