@@ -971,8 +971,9 @@
     padding: 15px;
     overflow: hidden;
     height: auto;
+    min-height: 0;
     width: 100%;
-    min-height:350px;    }
+}
 
  .news-card::after {
     content: "";
@@ -996,14 +997,14 @@
     z-index: 2;
     width: 100%;
 }
-
 .news-img img {
     width: 180px;
-    height: 220px;
+    height: 160px;
     object-fit: cover;
     display: block;
     margin: auto;
 }
+
 
 .news-info {
     position: relative;
