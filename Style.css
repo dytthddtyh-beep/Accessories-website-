@@ -970,9 +970,9 @@
     border-radius: 10px;
     padding: 15px;
     overflow: hidden;
-    height: 380px;
-    width: 80%;
-    }
+    height: auto;
+    width: 100%;
+    min-height:350px;    }
 
  .news-card::after {
     content: "";
@@ -998,9 +998,9 @@
 }
 
 .news-img img {
-    width: 90%;
-    height: 200px;
-    object-fit: contain;
+    width: 180px;
+    height: 220px;
+    object-fit: cover;
     display: block;
     margin: auto;
 }
